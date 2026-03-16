@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>TicketMatch — FC GenV</title>
+</head>
+<body>
+    <header>
+        <nav class="py-2">
+            <ul class="d-flex justify-content-between align-items-center px-5">
+                <a href="#" class="header-link">Acceuil</a>
+                <a href="#" class="header-link">Matchs</a>
+                <a href="#" class="header-link">Mes Réservations</a>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <center>
+            <h1>TicketMatch — FC GenV</h1>
+        </center>
+        <section class="next-match-section shadow m-3 rounded">
+            <h2 class="p-3">Prochain match</h2>
+            <div class="container">
+                <div class="d-flex justify-content-center align-items-center flex-column">
+                    <p id="date">25-3-2026</p><span id="hour">20:00</span>
+                    <p id="stade">El Maracana</p>
+                </div>
+                <div class="d-flex justify-content-around align-items-center">
+                    <p id="team-1">Team 1</p>
+                    <p id="team-2">Team 2</p>
+                </div>
+            </div>
+        </section>
+        <section class="p-3">
+            <h2>À propos du club</h2>
+            <div class="card">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magni numquam explicabo minus hic blanditiis dolore veniam necessitatibus quos, ipsa quam unde eos assumenda ullam suscipit mollitia error perferendis incidunt excepturi.</p>
+            </div>
+        </section>
+    </main>
+    <div class="h-50">
+        <form action="" id="form" class="border p-3">
+            <div class="row">
+                <div class="col-6">
+                    <div class="px-3">
+                        <span class="correct-name text-success"></span>
+                        <span class="error-name text-danger"></span>
+                        <label for="">Nom complet</label>
+                        <input type="text" name="name" class="form-control">
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="px-3">
+                        <span class="correct-email text-success"></span>
+                        <span class="error-email text-danger"></span>
+                        <label for="">Email</label>
+                        <input type="email" name="email" class="form-control">
+                    </div>
+                </div>
+            </div>
+            <div class="px-3">
+                <span class="correct-phone text-success"></span>
+                <span class="error-phone text-danger"></span>
+                <label for="">Téléphone</label>
+                <input type="tel" name="phone" class="form-control">
+            </div>
+            <div class="px-3">
+                <span class="correct-match text-success"></span>
+                <span class="error-match text-danger"></span>
+                <label for="match">Match</label>
+                <select name="match" id="match" class="form-control">
+                    <option name="match" value="FC GenV vs OC Youssoufia — 15/03/2026">FC GenV vs OC Youssoufia — 15/03/2026</option>
+                    <option name="match" value="FC GenV vs FC Bayern — 22/03/2026">FC GenV vs FC Bayern — 22/03/2026</option>
+                    <option name="match" value="FC GenV vs Madrid CF — 05/04/2026">FC GenV vs Madrid CF — 05/04/2026</option>
+                </select>
+            </div>
+            <div class="px-3">
+                <span class="correct-cat text-success"></span>
+                <span class="error-cat text-danger"></span>
+                <label for="category">Catégorie de place</label>
+                <input type="radio" name="category" id="category">Tribune
+                <input type="radio" name="category" id="category">Virage
+                <input type="radio" name="category" id="category">Pelouse
+            </div>
+            <div class="px-3">
+                <span class="correct-nb text-success"></span>
+                <span class="error-nb text-danger"></span>
+                <label for="">Nombre de tickets</label>
+                <input type="number" name="nbr-tickets" min="1" max="10" class="form-control">
+            </div>
+            <div class="px-3">
+                <span class="correct-cmt text-success"></span>
+                <span class="error-cmt text-danger"></span>
+                <label for="">Commentaire</label>
+                <textarea name="comment" id="" class="form-control"></textarea>
+            </div>
+            <div class="px-3">
+                <span class="correct-checkbox text-success"></span>
+                <span class="error-checkbox text-danger"></span>
+                <label for=""></label>
+                <input type="checkbox" name="checkbox" class="form-control"> J'accepte les conditions générales 
+            </div>
+            <div class="pe-3">
+                <button type="submit" class="float-right btn btn-success">Réserver mon ticket</button>
+            </div>
+        </form>
+    </div>
+    <footer class="d-flex justify-content-center align-items-center">
+        <p>© 2026 FC GenV — Tous droits réservés</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

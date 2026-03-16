@@ -1,0 +1,22 @@
+body{
+    font-family: sans-serif;
+    background-color: #f5f5f5;
+}
+
+header{
+    background-color: #27AE60;
+}
+
+.header-link{
+    color: #fff;
+    transition: 0.3s ease-in;
+}
+
+.header-link:hover{
+    color: aqua;
+    text-decoration: none;
+}
+
+.next-match-section{
+    border-left: 4px solid red;
+}
